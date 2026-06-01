@@ -3,9 +3,10 @@ package main
 import (
 	"fmt"
 	"log"
-	"practice/api"
-	"practice/config"
-	"practice/service"
+
+	"github.com/Qingruiliu0311/mvc-book-api/api"
+	"github.com/Qingruiliu0311/mvc-book-api/config"
+	"github.com/Qingruiliu0311/mvc-book-api/service"
 
 	"github.com/gin-gonic/gin"
 )

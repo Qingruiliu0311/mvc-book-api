@@ -3,9 +3,10 @@ package api
 import (
 	"errors"
 	"net/http"
-	"practice/model"
-	"practice/response"
-	"practice/service"
+
+	"github.com/Qingruiliu0311/mvc-book-api/model"
+	"github.com/Qingruiliu0311/mvc-book-api/response"
+	"github.com/Qingruiliu0311/mvc-book-api/service"
 
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"

@@ -2,7 +2,8 @@ package service
 
 import (
 	"context"
-	"practice/model"
+
+	"github.com/Qingruiliu0311/mvc-book-api/model"
 
 	"gorm.io/gorm"
 )
