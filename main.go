@@ -23,12 +23,13 @@ func main() {
 	}
 	conf := config.Get()
 	db := conf.DB.InitDB()
-	svc := service.NewBookService(db)
+	log := conf.Log.Logger()
+	svc := service.NewBookService(log, db)
 	r := gin.Default()
-	api.NewBookApiHandler(svc).Registry(r)
+	api.NewBookApiHandler(log, svc).Registry(r)
 	addr := fmt.Sprintf("%s:%d", conf.App.Host, conf.App.Port)
 	err = r.Run(addr)
 	if err != nil {
-		log.Println(err)
+		log.Error().Err(err).Msg("server start failed")
 	}
 }

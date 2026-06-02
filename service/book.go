@@ -4,17 +4,20 @@ import (
 	"context"
 
 	"github.com/Qingruiliu0311/mvc-book-api/model"
+	"github.com/rs/zerolog"
 
 	"gorm.io/gorm"
 )
 
 type BookService struct {
-	db *gorm.DB
+	db  *gorm.DB
+	log *zerolog.Logger
 }
 
-func NewBookService(db *gorm.DB) *BookService {
+func NewBookService(logger *zerolog.Logger, db *gorm.DB) *BookService {
 	return &BookService{
-		db: db,
+		db:  db,
+		log: logger,
 	}
 }
 

@@ -3,6 +3,9 @@ package config
 import (
 	"fmt"
 	"log"
+
+	mylog "github.com/Qingruiliu0311/mvc-book-api/log"
+
 	"os"
 
 	"github.com/goccy/go-yaml"
@@ -19,6 +22,7 @@ var config = &Config{
 		Username: "root",
 		Password: "123456",
 	},
+	Log: &mylog.Log{},
 }
 
 func (c *Config) String() string {

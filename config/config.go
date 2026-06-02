@@ -5,13 +5,16 @@ import (
 	"log"
 	"sync"
 
+	mylog "github.com/Qingruiliu0311/mvc-book-api/log"
+
 	"gorm.io/driver/mysql"
 	"gorm.io/gorm"
 )
 
 type Config struct {
-	App *App `yaml:"app"`
-	DB  *DB  `yaml:"database"` // ← 对应 yaml 里的 database
+	App *App       `yaml:"app"`
+	DB  *DB        `yaml:"database"` // ← 对应 yaml 里的 database
+	Log *mylog.Log `yaml:"log"`
 }
 
 type App struct {

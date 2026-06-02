@@ -32,7 +32,7 @@ type Console struct {
 
 type File struct {
 	// 是否开启文件记录
-	Enabled bool `toml:"enable" json:"enable" yaml:"enable"  env:"ENABLE"`
+	Enabled bool `toml:"enabled" json:"enabled" yaml:"enabled"  env:"ENABLED"`
 	// 文件的路径
 	FilePath string `toml:"file_path" json:"file_path" yaml:"file_path"  env:"PATH"`
 	// 单位M, 默认100M

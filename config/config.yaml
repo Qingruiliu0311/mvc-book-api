@@ -1,8 +1,21 @@
 app:
   host: "127.0.0.1"
-  port: 8080
+  port: 99999
 database:
   username: root
   password: 123456
   host: "127.0.0.1"
   port: 3306
+log:
+  console:
+    enabled: true
+    no_color: true
+  file:
+    enabled: true
+    file_path: "./log/applog"
+    max_size: 100
+    max_backups: 2
+    max_age: 1
+    compress: true
+  caller_deep: 2
+  level: 0

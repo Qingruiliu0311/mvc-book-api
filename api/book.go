@@ -7,19 +7,22 @@ import (
 	"github.com/Qingruiliu0311/mvc-book-api/model"
 	"github.com/Qingruiliu0311/mvc-book-api/response"
 	"github.com/Qingruiliu0311/mvc-book-api/service"
+	"github.com/rs/zerolog"
 
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"
 )
 
-func NewBookApiHandler(svc *service.BookService) *BookApiHandler {
+func NewBookApiHandler(log *zerolog.Logger, svc *service.BookService) *BookApiHandler {
 	return &BookApiHandler{
 		svc: svc,
+		log: log,
 	}
 }
 
 type BookApiHandler struct {
 	svc *service.BookService
+	log *zerolog.Logger
 }
 
 func (c BookApiHandler) Registry(r *gin.Engine) {
